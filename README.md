@@ -1,5 +1,7 @@
 # ESPFlight Documentation
 
+**Learn. Build. Fly.**
+
 **GitHub release/build entry point for the ESPFlight documentation ecosystem.**
 
 This repository provides the stable GitHub-facing documentation needed to identify, build, and validate the published ESPFlight platform baseline.
@@ -74,6 +76,6 @@ See [LICENSE.md](LICENSE.md) for details.
 
 ## ESPFlight
 
-**Learn it. Build it. Change it. Create your own.**
+**Learn. Build. Fly.**
 
 https://espflight.com
