@@ -4,12 +4,12 @@ This page is the shortest official path for building and validating the ESPFligh
 
 ## v1.0 baseline
 
-Use these versions together:
+The documented compatibility baseline is:
 
 - **ESPFlight Firmware v1.0.0**
 - **ESPFlight Hardware Reference v1.0**
 - **ESPFlight Application v1.0.0**
-- **ESPFlight Protocol 2**
+- **ESPFlight Protocol (EFP)**
 
 ## 1. Review the hardware
 
@@ -32,7 +32,7 @@ Before applying power:
 - verify supply voltage and polarity;
 - verify installed modules and connections.
 
-Perform initial validation without propellers where appropriate.
+Keep propellers removed for initial bench validation.
 
 ## 3. Download and configure the firmware
 
@@ -45,24 +45,23 @@ The published v1.0.0 tag remains the release baseline. For the documentation cor
 
 ## 4. Install the ESPFlight Application
 
-ESPFlight Application v1.0.0 is the validated Android application for the v1.0 baseline.
+ESPFlight Application v1.0.0 is the documented Android application for the v1.0 baseline. The published release had no attached APK or checksum when checked on 29 November 2026.
 
 - Application page: https://espflight.com/app/
 - Application repository: https://github.com/espflight/application
 - Application v1.0.0 release: https://github.com/espflight/application/releases/tag/v1.0.0
-- Direct APK: https://github.com/espflight/application/releases/download/v1.0.0/ESPFlight_Application_v1.0.0.apk
 
-Only install the official APK distributed through ESPFlight channels.
+Obtain the official APK and checksum only through these channels. Stop if either is unavailable or the computed SHA-256 does not match. Install the verified APK and confirm the application opens before proceeding.
 
 ## 5. Connect on a trusted local network
 
-ESPFlight Protocol 2 uses local Wi-Fi communication.
+ESPFlight Protocol (EFP) uses local Wi-Fi communication. The maintained platform requires a verified email account for local control; sign in while online and associate the intended compatible board with your account. Multiple boards may be associated with an account, and association is nonexclusive. It does not establish physical ownership or control authority.
 
 The v1 control and telemetry transport does not provide encrypted or authenticated protection against hostile clients on the same network. Use a private, trusted local network for flight control and testing.
 
 ## 6. Validate before flight
 
-Before installing propellers or attempting controlled flight, verify:
+Complete bench validation without propellers before installing them or attempting controlled flight. Verify:
 
 - motor order and motor direction;
 - propeller direction;
