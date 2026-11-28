@@ -32,23 +32,23 @@ For the current public v1.0 platform, start here:
 
 **[Build ESPFlight v1.0](BUILD_V1.0.md)**
 
-The validated v1.0 baseline uses:
+The documented v1.0 compatibility baseline uses:
 
 - ESPFlight Firmware v1.0.0
 - ESPFlight Hardware Reference v1.0
 - ESPFlight Application v1.0.0
-- ESPFlight Protocol 2
+- ESPFlight Protocol (EFP)
 
-The build path connects the public EasyEDA hardware source, validated GitHub Releases, Android application, firmware setup, network-security note, and pre-flight validation steps.
+The build path connects the public EasyEDA hardware source, GitHub release records, Android application, firmware setup, network-security note, and pre-flight validation steps. The Android release had no attached APK or checksum when checked on 29 November 2026; follow the availability and verification stop conditions in the build guide.
 
 ## Typical workflow
 
 1. Build or prepare compatible hardware.
 2. Configure and flash ESPFlight Firmware.
-3. Validate the hardware and control directions.
-4. Connect using the ESPFlight Application.
-5. Perform safety checks.
-6. Proceed to controlled flight testing.
+3. Obtain and verify the official APK; install it and confirm the application opens. Stop if the official files are unavailable or the checksum does not match.
+4. Sign in with a verified email account, associate the intended compatible board, and connect over a trusted local network.
+5. Complete bench validation without propellers and the preflight checks.
+6. Proceed to controlled flight testing only after validation passes.
 
 For detailed instructions at each step, use the complete documentation website.
 
@@ -62,7 +62,7 @@ Always follow applicable laws and safety requirements.
 
 ## Network security
 
-ESPFlight Protocol 2 is intended for use on trusted local Wi-Fi networks. The v1 control and telemetry transport does not provide encrypted or authenticated protection against hostile clients on the same network.
+ESPFlight Protocol (EFP) is intended for use on trusted local Wi-Fi networks. The v1 control and telemetry transport does not provide encrypted or authenticated protection against hostile clients on the same network.
 
 Use a private, trusted network for flight control and testing.
 
