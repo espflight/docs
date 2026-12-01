@@ -45,7 +45,7 @@ The published v1.0.0 tag remains the release baseline. For the documentation cor
 
 ## 4. Install the ESPFlight Application
 
-ESPFlight Application v1.0.0 is the documented Android application for the v1.0 baseline. The published release had no attached APK or checksum when checked on 29 November 2026.
+ESPFlight Application v1.0.0 (Android build code 5) is the documented Android application for the v1.0 baseline. The signed Universal APK prepared for distribution requires Android 7.0 (API 24) or later. Check the official release Assets section for the APK and its SHA-256 checksum.
 
 - Application page: https://espflight.com/app/
 - Application repository: https://github.com/espflight/application
