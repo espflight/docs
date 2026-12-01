@@ -39,7 +39,7 @@ The documented v1.0 compatibility baseline uses:
 - ESPFlight Application v1.0.0
 - ESPFlight Protocol (EFP)
 
-The build path connects the public EasyEDA hardware source, GitHub release records, Android application, firmware setup, network-security note, and pre-flight validation steps. The Android release had no attached APK or checksum when checked on 29 November 2026; follow the availability and verification stop conditions in the build guide.
+The build path connects the public EasyEDA hardware source, GitHub release records, Android application, firmware setup, network-security note, and pre-flight validation steps. Follow the official Android release's availability and checksum verification requirements in the build guide.
 
 ## Typical workflow
 
